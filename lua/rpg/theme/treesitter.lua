@@ -138,6 +138,7 @@ function M.get(c, hp)
 		["@function.builtin.lua"] = { fg = c.base.green },
 		["@keyword.function.lua"] = { fg = c.base.red, bold = true, italic = false },
 		["@keyword.lua"] = { fg = c.base.red, italic = true, bold = true },
+		["@keyword.vim"] = { fg = c.base.red },
 		["@namespace.lua"] = { fg = c.base.red },
 		["@parameter.lua"] = { fg = c.base.cyan, italic = true },
 		["@variable.lua"] = { fg = c.base.foreground },
